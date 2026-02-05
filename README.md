@@ -47,14 +47,14 @@ weather-analytics/
 │
 ├── src/
 │ └── weather_analytics/
-│ ├── **init**.py
+│ ├── __init__.py
 │ ├── exceptions.py
 │ ├── models.py
 │ ├── analytics.py
 │ └── validators.py
 │
 ├── tests/
-│ ├── **init**.py
+│ ├── __init__.py
 │ ├── test_weatherdata.py
 │ └── test_analytics.py
 │
@@ -119,7 +119,7 @@ A GitHub Actions workflow automatically executes the test suite using Python 3.1
 
 ## Technologies Used
 
-• Python 3.12
+• Python 3.14.2
 • Pytest
 • GitHub Actions
 • Dataclasses
@@ -128,4 +128,4 @@ A GitHub Actions workflow automatically executes the test suite using Python 3.1
 ## License
 
 This project is licensed under the MIT License.
-See the LICENSE file for details.
+See the [LICENSE](https://github.com/cherryaugusta/weather-analytics/blob/main/LICENSE) file for details.
