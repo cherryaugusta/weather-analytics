@@ -1,0 +1,8 @@
+[project]
+name = "weather-analytics"
+version = "1.0.0"
+description = "Educational weather data analytics project"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
